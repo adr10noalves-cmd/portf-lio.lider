@@ -1,0 +1,6 @@
+{
+  "name": "Líder Treinamento e Consultoria",
+  "description": "Segurança e Medicina do Trabalho, Consultoria Empresarial, Treinamentos NRs e e-Social com abrangência em todo território nacional.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
